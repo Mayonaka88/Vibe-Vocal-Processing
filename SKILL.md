@@ -1,18 +1,20 @@
 ---
-name: studio-vocal-polish
+name: vibe-vocal-processing
 description: >-
-  Studio-grade, human-preserving DSP workflow for cleaning and polishing raw vocal
-  recordings without AI regeneration. Use when the user asks to clean up, denoise,
-  de-click, repair take splices, attenuate or remove breaths (light, medium, hard,
-  or full), de-mud, compress, saturate, or master a lead vocal, backing vocal, rap
-  take, acoustic vocal, or spoken voiceover to studio quality.
+  Vibe Vocal Processing — studio-grade, human-preserving DSP workflow for turning
+  raw vocal recordings into polished studio vocals without AI regeneration. Use
+  when the user asks to clean up, denoise, de-click, repair take splices,
+  attenuate or remove breaths (light, medium, hard, or full), de-mud, compress,
+  saturate, or master a lead vocal, backing vocal, rap take, acoustic vocal, or
+  spoken voiceover to studio quality.
 ---
 
-# Studio Vocal Polish Workflow
+# Vibe Vocal Processing
 
-A non-generative, pure-DSP vocal engineering workflow that turns raw recordings into
-polished, human-sounding studio vocals while preserving exact performance, timing,
-pitch, sample rate, bit depth, and DAW grid alignment.
+A non-generative, pure-DSP vocal engineering workflow ("vibe coding for vocals")
+that turns raw recordings into polished, human-sounding studio vocals while
+preserving exact performance, timing, pitch, sample rate, bit depth, and DAW
+grid alignment.
 
 **Core Principles**
 - **Never regenerate or synthesize the voice** — preserve 100% of the human performance.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Studio Vocal Polish DSP Engine
+Vibe Vocal Processing — Studio DSP Engine
 Human-preserving, non-generative studio vocal engineering pipeline:
   Stage 1: Click / take-splice repair (pitch-synchronous phase-aligned crossfade)
            + DC removal + voice-adaptive HPF + open-area MMSE-LSA noise removal
@@ -887,7 +887,7 @@ def parse_noise_regions(spec: str):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Studio Vocal Polish DSP Pipeline")
+    ap = argparse.ArgumentParser(description="Vibe Vocal Processing — Studio DSP Pipeline")
     ap.add_argument("input", help="Input raw vocal audio file")
     ap.add_argument("-o", "--output", required=True, help="Output polished WAV path")
     ap.add_argument("--work-dir", default=None, help="Optional scratch directory for reports/montage/intermediates")

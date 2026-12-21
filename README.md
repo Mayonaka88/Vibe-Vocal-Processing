@@ -1,8 +1,8 @@
-# Studio Vocal Polish — AI Agent Skill
+# Vibe Vocal Processing — AI Agent Skill
 
-A studio-grade, **non-generative** DSP vocal engineering skill for AI coding and audio agents (Google Antigravity, Claude Code, OpenAI Codex, and other `SKILL.md`-compatible agents).
+**Vibe Vocal Processing** is a studio-grade, **non-generative** DSP vocal engineering skill for AI coding and audio agents (Google Antigravity, Claude Code, OpenAI Codex, and other `SKILL.md`-compatible agents).
 
-Turns raw vocal takes into polished, human-sounding studio vocals while preserving **100% of the original performance, pitch, phrasing, timing, sample rate, bit depth, and DAW grid alignment**—zero AI voice regeneration.
+Drop in a raw vocal take, describe the vibe you want, and get a polished, human-sounding studio vocal while preserving **100% of the original performance, pitch, phrasing, timing, sample rate, bit depth, and DAW grid alignment**—zero AI voice regeneration.
 
 ## What It Does
 
@@ -27,24 +27,24 @@ Turns raw vocal takes into polished, human-sounding studio vocals while preservi
 
 ### Via `skills` CLI (recommended)
 ```bash
-npx skills add Mayonaka88/studio-vocal-polish
+npx skills add Mayonaka88/vibe-vocal-processing
 ```
 
 ### Manual Install
 
 **Google Antigravity** (global):
 ```bash
-git clone https://github.com/Mayonaka88/studio-vocal-polish.git ~/.gemini/config/skills/studio-vocal-polish
+git clone https://github.com/Mayonaka88/vibe-vocal-processing.git ~/.gemini/config/skills/vibe-vocal-processing
 ```
 
 **Claude Code** (global):
 ```bash
-git clone https://github.com/Mayonaka88/studio-vocal-polish.git ~/.claude/skills/studio-vocal-polish
+git clone https://github.com/Mayonaka88/vibe-vocal-processing.git ~/.claude/skills/vibe-vocal-processing
 ```
 
 **Project-local (any agent supporting `.agents/skills/`)**:
 ```bash
-git clone https://github.com/Mayonaka88/studio-vocal-polish.git .agents/skills/studio-vocal-polish
+git clone https://github.com/Mayonaka88/vibe-vocal-processing.git .agents/skills/vibe-vocal-processing
 ```
 
 ## Prerequisites
@@ -82,7 +82,7 @@ python scripts/vocal_polish.py "my_vocal.wav" -o "my_vocal - fixed.wav" \
 ## Repository Structure
 
 ```text
-studio-vocal-polish/
+vibe-vocal-processing/
 ├── SKILL.md                      # Agent workflow instructions & verification checklist
 ├── README.md                     # Overview & installation guide
 ├── requirements.txt              # Python dependencies

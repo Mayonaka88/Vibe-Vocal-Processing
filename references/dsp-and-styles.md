@@ -1,4 +1,4 @@
-# Studio Vocal Polish — DSP & Vocal Style Reference
+# Vibe Vocal Processing — DSP & Vocal Style Reference
 
 Detailed tuning guide for adapting [vocal_polish.py](../scripts/vocal_polish.py) across
 all vocal styles, voice registers, and recording conditions.

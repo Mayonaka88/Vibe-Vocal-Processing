@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Studio Vocal Inspection & Diagnostics Helper (Step 0)
+Vibe Vocal Processing — Inspection & Diagnostics Helper (Step 0)
 Analyzes any vocal WAV/FLAC/MP3/AIFF file for:
   - Format metadata (sample rate, bit depth, channels, exact sample count)
   - Mono vs true-stereo detection
@@ -213,7 +213,7 @@ def export_previews(src_path: str, out_dir: Path, sections: list, dur: float):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Inspect a vocal audio file before studio processing.")
+    ap = argparse.ArgumentParser(description="Vibe Vocal Processing: inspect a vocal audio file before studio processing.")
     ap.add_argument("input", help="Input vocal audio file (WAV/FLAC/AIFF/MP3)")
     ap.add_argument("--bpm", type=float, default=None, help="Optional song BPM to scan beat-grid take cuts")
     ap.add_argument("--key", type=str, default=None, help="Optional musical key metadata (e.g. 'Ab major')")
