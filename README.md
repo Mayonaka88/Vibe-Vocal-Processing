@@ -27,24 +27,24 @@ Drop in a raw vocal take, describe the vibe you want, and get a polished, human-
 
 ### Via `skills` CLI (recommended)
 ```bash
-npx skills add Mayonaka88/vibe-vocal-processing
+npx skills add Mayonaka88/Vibe-Vocal-Processing
 ```
 
 ### Manual Install
 
 **Google Antigravity** (global):
 ```bash
-git clone https://github.com/Mayonaka88/vibe-vocal-processing.git ~/.gemini/config/skills/vibe-vocal-processing
+git clone https://github.com/Mayonaka88/Vibe-Vocal-Processing.git ~/.gemini/config/skills/vibe-vocal-processing
 ```
 
 **Claude Code** (global):
 ```bash
-git clone https://github.com/Mayonaka88/vibe-vocal-processing.git ~/.claude/skills/vibe-vocal-processing
+git clone https://github.com/Mayonaka88/Vibe-Vocal-Processing.git ~/.claude/skills/vibe-vocal-processing
 ```
 
 **Project-local (any agent supporting `.agents/skills/`)**:
 ```bash
-git clone https://github.com/Mayonaka88/vibe-vocal-processing.git .agents/skills/vibe-vocal-processing
+git clone https://github.com/Mayonaka88/Vibe-Vocal-Processing.git .agents/skills/vibe-vocal-processing
 ```
 
 ## Prerequisites
